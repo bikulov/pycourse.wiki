@@ -5,3 +5,5 @@
 1. Implement task manager with json file as storage
 1. Implement simple sed
 1. Implement simple batch file renamer
+1. Create tool that takes file with list of urls and a map of { stop-word : value }. For each url accumulate all values from stop-words that are in url. Sort urls by total value and print them to file.
+1. Implement tool for lottery: it can generate list of lottery tickets numbers and write it to file, then determine several winners from list of numbers in file.
